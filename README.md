@@ -1,7 +1,6 @@
 # modularGuitar
 a custom, modular, headless, and hella awesome guitar for the price of an entry model
-<img width="785" height="656" alt="image" src="https://github.com/user-attachments/assets/c7b9d398-5828-4d80-bda6-ab50d45a0bd1" />
-
+<img width="785" height="656" alt="Screenshot 2026-11-28 205947" src="https://github.com/user-attachments/assets/3875e70f-3aae-45c7-9b1e-85dbdd8bc772" />
 
 ## purpose
 modularGuitar is a full documentation of designing and building my own custom and modular guitar; from the .step files of the 3d printed body to the reasoning behind selecting a specific pickup. the aim is to document how, why, and what i could've done differently so that anyone can improve upon this for their own project/iteration.
@@ -23,30 +22,4 @@ the two core parts contain all of the mechanical stress of the instrument, allow
 
 ## assembly
 after printing all of the pieces (ten including the pickguards), interlock the core halves, insert the steel rods and heated inserts, and finally interlock the remaining body pieces. after those steps the assembly is the same as any other guitar kit!
-
-
-
-## featured specs
-- HSS strat pickups and electronics
-- vintage thinline body inspired design
-- custom brass pickguard adapted to control layout
-- 24 fret 25.5in headless neck with a V profile
-- hipshot headless 6 string fixed bridge assembly
-
-
-
-
-
-## radom shi
-
-- 3d assembly
-- schematic or wiring diagram
-- 3d render
-- anything else
-- demo video link
-- images of final product
-
-- repo should incude step files
-- source projet assembly files
-- bom as a .csv with a link to each item
-- anything else
+<img width="785" height="656" alt="Screenshot 2026-11-28 205947" src="https://github.com/user-attachments/assets/b467c9a1-32fa-4b92-a8ba-54f52ee698d8" />
