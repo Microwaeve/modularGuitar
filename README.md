@@ -22,4 +22,5 @@ the two core parts contain all of the mechanical stress of the instrument, allow
 
 ## assembly
 after printing all of the pieces (ten including the pickguards), interlock the core halves, insert the steel rods and heated inserts, and finally interlock the remaining body pieces. after those steps the assembly is the same as any other guitar kit!
+
 <img width="785" height="656" alt="Screenshot 2026-11-28 205947" src="https://github.com/user-attachments/assets/b467c9a1-32fa-4b92-a8ba-54f52ee698d8" />
