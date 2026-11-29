@@ -5,7 +5,7 @@ a custom, modular, headless, and hella awesome guitar for the price of an entry 
 ## purpose
 modularGuitar is a full documentation of designing and building my own custom and modular guitar; from the .step files of the 3d printed body to the reasoning behind selecting a specific pickup. the aim is to document how, why, and what i could've done differently so that anyone can improve upon this for their own project/iteration.
 #### but like why would u make ts tho??
-cuz my current guitar is over 60 years old and on life support, also lets be reel making a guitar in the first place is hella aura
+cuz my current guitar is over 60 years old and on life support; also lets be reel making a guitar in the first place is hella aura
 
 ## features
 - headless neck design
